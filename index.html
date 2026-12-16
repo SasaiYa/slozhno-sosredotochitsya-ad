@@ -4,11 +4,23 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="Почему нам трудно сосредоточиться и как вернуть внимание: причины, полезные советы и иллюстрации." />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <title>Сложно сосредоточиться</title>
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="rec-decor" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +47,121 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title shadow-decor">no focus</h1>
+      <p class="header__title title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+
+    <main class="main">
+      <section class="section" aria-labelledby="why-title">
+        <h2 class="title section__heading" id="why-title">Почему сосредоточиться так сложно</h2>
+        <ul class="articles-list">
+          <li>
+            <article class="article">
+              <h3 class="title title-decor">Многозадачность</h3>
+              <p>Когда задач слишком много, внимание начинает распадаться. Нам кажется, что можно одновременно отвечать на сообщения, работать и слушать новости. На деле мозг всё время переключается между занятиями. Каждое такое переключение требует усилий, а важные детали легко теряются.</p>
+              <p>Поэтому длинный список дел лучше превратить в короткую последовательность: выбрать одно действие и закончить его, прежде чем начинать следующее.</p>
+            </article>
+          </li>
+          <li>
+            <article class="article">
+              <h3 class="title title-decor">Дофамин</h3>
+              <p>Быстрые награды оказываются особенно привлекательными, когда задача сложная. Новое уведомление или забавное видео обещает приятные эмоции прямо сейчас. После этого вернуться к скучному, но важному делу бывает труднее.</p>
+              <p>Полезно убрать лишние уведомления и оставить небольшие перерывы на отдых: так внимание меньше зависит от случайных отвлекающих сигналов.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section section-what" aria-labelledby="what-title">
+        <h2 class="title section__heading" id="what-title">Что снижает концентрацию внимания?</h2>
+        <ul class="articles-list section-what__articles-list">
+          <li>
+            <article class="article">
+              <h3 class="title title-decor">Многозадачность</h3>
+              <p>Постоянные попытки держать в голове несколько дел создают ощущение спешки. От этого сложнее замечать ошибки и доводить начатое до конца. Чем чаще мы <a class="article__link" href="https://ru.wikipedia.org/wiki/Многозадачность" target="_blank" rel="noopener noreferrer">переключаемся между задачами</a>, тем больше энергии тратим на возвращение к работе.</p>
+            </article>
+          </li>
+          <li>
+            <article class="article">
+              <h3 class="title title-decor">Еда</h3>
+              <p>Когда мы долго не едим или питаемся одними сладостями, уровень энергии меняется слишком резко. После короткого прилива бодрости может наступить сонливость. Регулярная еда и вода помогают поддерживать комфортное самочувствие в течение дня.</p>
+            </article>
+          </li>
+          <li>
+            <article class="article">
+              <h3 class="title title-decor">Гаджеты</h3>
+              <p>Телефон лежит рядом, вкладки множатся, а сообщения мигают одно за другим. Даже короткая проверка отвлекает от основного занятия. Если убрать экран с уведомлениями из поля зрения, вернуться к сосредоточенной работе будет намного проще.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section section-how" aria-labelledby="how-title">
+        <h2 class="title section__heading" id="how-title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="section-how__content">
+          <h3 class="title title-decor section-how__title">5 простых (на самом деле не очень) советов</h3>
+          <ul class="articles-list section-how__articles-list">
+            <li>
+              <article class="article">
+                <h4 class="title title-decor article__title_tip">Представьте небо и облака</h4>
+                <p>Выделите несколько минут на спокойное дыхание. Представляйте, что тревожные мысли проходят, как облака, а вы наблюдаете за ними со стороны. Не нужно заставлять себя перестать думать: достаточно мягко возвращать внимание к происходящему сейчас.</p>
+              </article>
+            </li>
+            <li>
+              <article class="article">
+                <h4 class="title title-decor article__title_tip">Включите музыку</h4>
+                <p>Некоторым людям помогает ровный ненавязчивый звук: инструментальная музыка, природный шум или спокойный фон. Если хочется подпевать и постоянно менять треки, лучше попробовать тишину.</p>
+              </article>
+            </li>
+            <li>
+              <article class="article">
+                <h4 class="title title-decor article__title_tip">Прогуляйтесь</h4>
+                <p>Небольшая прогулка даёт возможность отдохнуть от экрана и сменить обстановку. Даже двадцать минут на улице помогают сделать паузу, после которой легче снова взяться за задачу.</p>
+              </article>
+            </li>
+            <li>
+              <article class="article">
+                <h4 class="title title-decor article__title_tip">Хорошо ешьте</h4>
+                <p>Не стоит пропускать обед ради срочных задач. Сытная еда с овощами, крупами и другими привычными продуктами поможет провести рабочий день без лишних отвлечений на голод.</p>
+              </article>
+            </li>
+            <li>
+              <article class="article">
+                <h4 class="title title-decor article__title_tip">Читайте</h4>
+                <p>Бумажная книга — простой повод ненадолго убрать телефон. Начните с небольшого отрывка и постепенно увеличивайте время чтения: так получится тренировать привычку удерживать внимание на одном занятии.</p>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-gallery" aria-labelledby="gallery-title">
+        <h2 class="title title-decor section-gallery__title" id="gallery-title">А можно в картинках?</h2>
+        <ul class="gallery-list">
+          <li class="gallery-list__item">
+            <img class="gallery-list__item-img" src="./images/sunset.png" alt="Небо с цветными облаками на закате" loading="lazy" />
+          </li>
+          <li class="gallery-list__item">
+            <img class="gallery-list__item-img" src="./images/ice-cream.png" alt="Мороженое на фоне яркого цвета" loading="lazy" />
+          </li>
+          <li class="gallery-list__item">
+            <img class="gallery-list__item-img" src="./images/tape.png" alt="Кассета с музыкальной записью" loading="lazy" />
+          </li>
+          <li class="gallery-list__item">
+            <img class="gallery-list__item-img" src="./images/books.png" alt="Стопка книг на столе" loading="lazy" />
+          </li>
+          <li class="gallery-list__item">
+            <img class="gallery-list__item-img" src="./images/street.png" alt="Улица для неспешной прогулки" loading="lazy" />
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="page-title shadow-decor">focus</h2>
+    </footer>
   </body>
 </html>
