@@ -1,8 +1,10 @@
 (function initTheme() {
-  const theme = localStorage.getItem('theme');
-  if (theme) {
-    setTheme(theme);
-  }
+  try {
+    const theme = localStorage.getItem('theme');
+    if (['light', 'dark', 'auto'].includes(theme)) {
+      setTheme(theme);
+    }
+  } catch {}
 })();
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -26,9 +28,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function setTheme(theme) {
-  document.documentElement.className = '';
+  document.documentElement.classList.remove('theme-light', 'theme-dark', 'theme-auto');
   document.documentElement.classList.add(`theme-${theme}`);
-  localStorage.setItem('theme', theme);
+  try {
+    localStorage.setItem('theme', theme);
+  } catch {}
 }
 
 function setActiveButton(buttonsArray, theme) {
